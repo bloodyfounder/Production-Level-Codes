@@ -1,4 +1,4 @@
-- Modular feature-based structure : Bloody Coder
+- Modular feature-based structure : Bloody Founder
 ```
 project-root/
 ├── .env
